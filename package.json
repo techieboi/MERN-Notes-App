@@ -1,0 +1,21 @@
+{
+  "name": "mern-notes-app",
+  "version": "1.0.0",
+  "description": "Full-stack notes application using MongoDB, Express, React and Node.js",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "npm install --include=dev --prefix client && npm run build --prefix client",
+    "heroku-postbuild": "npm run build"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "author": "Hardik Yadav",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}
